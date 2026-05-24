@@ -1,0 +1,120 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - heading "React Component Generator" [level=1] [ref=e7]
+      - generic [ref=e9]:
+        - generic [ref=e15]:
+          - generic [ref=e60]:
+            - generic [ref=e63]: "Create a pricing card component with three tiers: Basic, Pro, and Enterprise"
+            - img [ref=e66]
+          - generic [ref=e87]:
+            - img [ref=e90]
+            - generic [ref=e95]:
+              - generic [ref=e98]: Creating App.jsx
+              - separator [ref=e99]
+              - generic [ref=e102]: Creating PricingCard.jsx
+              - separator [ref=e103]
+              - paragraph [ref=e105]: Done! Created a pricing card component with three tiers. The Pro tier is highlighted as the most popular option with a badge, ring effect, and gradient background. Each card includes features, pricing, and a call-to-action button with hover effects.
+        - generic [ref=e23]:
+          - textbox "Describe the React component you want to create..." [ref=e24]
+          - button [disabled] [ref=e25]:
+            - img [ref=e26]
+    - separator [ref=e29]
+    - generic [ref=e31]:
+      - generic [ref=e32]:
+        - tablist [ref=e34]:
+          - tab "Preview" [ref=e35]
+          - tab "Code" [selected] [ref=e36]
+        - generic [ref=e37]:
+          - button "Sign In" [ref=e38]
+          - button "Sign Up" [ref=e39]
+      - generic [ref=e106]:
+        - generic [ref=e112]:
+          - generic [ref=e113]:
+            - generic [ref=e114] [cursor=pointer]:
+              - img [ref=e115]
+              - img [ref=e117]
+              - generic [ref=e119]: components
+            - generic [ref=e122] [cursor=pointer]:
+              - img [ref=e123]
+              - generic [ref=e128]: PricingCard.jsx
+          - generic [ref=e130] [cursor=pointer]:
+            - img [ref=e131]
+            - generic [ref=e136]: App.jsx
+        - separator [ref=e137]
+        - code [ref=e142]:
+          - generic [ref=e143]:
+            - generic [ref=e145]:
+              - generic [ref=e420]: "1"
+              - generic [ref=e150]: "2"
+              - generic [ref=e421]:
+                - generic [ref=e422] [cursor=pointer]: 
+                - generic [ref=e423]: "3"
+              - generic [ref=e424]:
+                - generic [ref=e425] [cursor=pointer]: 
+                - generic [ref=e426]: "4"
+              - generic [ref=e427]:
+                - generic [ref=e428] [cursor=pointer]: 
+                - generic [ref=e429]: "5"
+              - generic [ref=e430]:
+                - generic [ref=e431] [cursor=pointer]: 
+                - generic [ref=e432]: "6"
+              - generic [ref=e433]:
+                - generic [ref=e434] [cursor=pointer]: 
+                - generic [ref=e435]: "7"
+              - generic [ref=e168]: "8"
+              - generic [ref=e172]: "9"
+              - generic [ref=e176]: "10"
+              - generic [ref=e436]:
+                - generic [ref=e437] [cursor=pointer]: 
+                - generic [ref=e438]: "11"
+              - generic [ref=e439]:
+                - generic [ref=e440] [cursor=pointer]: 
+                - generic [ref=e441]: "12"
+              - generic [ref=e442]:
+                - generic [ref=e443] [cursor=pointer]: 
+                - generic [ref=e444]: "13"
+              - generic [ref=e445]:
+                - generic [ref=e446] [cursor=pointer]: 
+                - generic [ref=e447]: "14"
+              - generic [ref=e188]: "15"
+              - generic [ref=e455]: "16"
+              - generic [ref=e457]: "17"
+              - generic [ref=e459]: "18"
+              - generic [ref=e461]: "19"
+              - generic [ref=e462]:
+                - generic [ref=e463] [cursor=pointer]: 
+                - generic [ref=e464]: "20"
+              - generic [ref=e466]: "21"
+            - generic [ref=e360]:
+              - generic [ref=e545]: "import { Check } from 'lucide-react';"
+              - generic [ref=e547]: "export default function PricingCard({ tier, price,"
+              - generic [ref=e549]: return (
+              - generic [ref=e551]: <div
+              - generic [ref=e553]: "className={`relative rounded-lg"
+              - generic [ref=e555]: highlighted
+              - generic [ref=e557]: "? 'bg-gradient-to-br from-blue-600"
+              - generic [ref=e559]: to-blue-700 ring-2 ring-blue-400 shadow-2xl'
+              - generic [ref=e561]: ": 'bg-slate-700 shadow-lg'"
+              - generic [ref=e563]: "}`}"
+              - generic [ref=e565]: ">"
+              - generic [ref=e567]: "{highlighted && ("
+              - generic [ref=e569]: <div className="absolute -top-4 left-1/2
+              - generic [ref=e571]: <span className="bg-blue-400 text-blue-900
+              - generic [ref=e573]: Most Popular
+              - generic [ref=e575]: "description, features, highlighted }) {"
+              - generic [ref=e577]: transition-transform duration-300
+              - generic [ref=e579]: "hover:scale-105 ${"
+              - generic [ref=e581]: transform -translate-x-1/2">
+              - generic [ref=e583]: px-4 py-1 rounded-full text-sm
+              - generic [ref=e585]: font-semibold">
+              - generic [ref=e587]: </span>
+              - generic [ref=e589]: </div>
+              - generic [ref=e591]: ")}"
+              - generic [ref=e594]: <div className="p-8">
+              - generic [ref=e596]: <h3 className="text-2xl font-bold text-white
+            - textbox "Editor content" [ref=e417]: "</span> </div> ))} </div> </div> </div> ); }"
+  - alert [ref=e50]
+  - generic [ref=e418]:
+    - alert
+    - alert
